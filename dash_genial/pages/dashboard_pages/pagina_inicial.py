@@ -2,6 +2,7 @@ import pandas as pd
 import streamlit as st
 
 from numpy.random import default_rng as rng
+from statements.sql_statements import fn_connection_dw, fn_consult_values 
 
 st.subheader('Genial Prospect', divider=True)
 
@@ -16,5 +17,6 @@ df = pd.DataFrame(
 )
 
 st.area_chart(df, x="col1", y="col2", color="col3")
+
 
 st.button('Confirmar')

@@ -1,2 +1,10 @@
 .venv
 .git
+
+# Importante: O arquivo .env PRECISA estar parametrizado no seu computador.
+# Crie um arquivo .env na maquina local contendo as informaçõs necessária expostas no código (dash_genial\statements\sql_statements.py).
+# Caso tenha duvidas, leia o README - (DASHBOARD) ou converse diretamente com o GuilFaria.
+
+.env
+__*
+
