@@ -1,0 +1,18 @@
+[theme]
+base="light"
+primaryColor="#0d1d96"
+secondaryBackgroundColor= "#f4f5f6"
+
+buttonRadius = "2rem"
+borderColor = "#0d1d96"
+
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito&display=swap"
+headingFont = "sans-serif"
+codeFont = "monospace"
+baseFontSize= 18
+
+[theme.sidebar]
+backgroundColor="#070817"
+
+[client]
+toolbarMode = "auto"
